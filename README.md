@@ -9,5 +9,5 @@
 ### Hi everyone! I'm **EASSt-1**, a Python developer
 
 - I mostly write in **Python**. I enjoy building practical Windows tools and experimenting with local LLMs — keeping everything running right on my own PC without clouds, sign-ups, or heavy hardware load.
-- Currently working on **[Rete](https://github.com/EASSt-1/Rete)**t — a fully offline desktop AI assistant with persistent memory, web search, and system commands.
+- Currently working on **[Rete](https://github.com/EASSt-1/Rete)** — a fully offline desktop AI assistant with persistent memory, web search, and system commands.
 - Focused on writing clean code and getting the most out of everyday hardware.
